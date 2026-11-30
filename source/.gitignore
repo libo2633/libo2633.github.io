@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.npm-cache/
+.playwright-browsers/
+test-results/
+playwright-report/
+*.log
+.DS_Store
