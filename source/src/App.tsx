@@ -291,7 +291,7 @@ export default function App() {
                 <span>Google Scholar</span>
                 <ArrowUpRight className="link-arrow" aria-hidden="true" />
               </a>
-              <a href="https://www.sem.tsinghua.edu.cn/info/1210/31951.htm" target="_blank" rel="noreferrer">
+              <a href={isZh ? 'https://www.sem.tsinghua.edu.cn/info/1210/31951.htm' : 'https://www.sem.tsinghua.edu.cn/en/info/1233/6986.htm'} target="_blank" rel="noreferrer">
                 <Building2 aria-hidden="true" />
                 <span>{copy.facultyProfile}</span>
                 <ArrowUpRight className="link-arrow" aria-hidden="true" />
