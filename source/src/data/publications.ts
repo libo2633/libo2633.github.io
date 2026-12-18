@@ -1,5 +1,8 @@
 // 题录逐条提取自清华大学经济管理学院教师主页。
 export const publications = [
+  "Qianyi Chen, Ying Chen, Bo Li. (2027). Practical Performative Policy Learning with Strategic Agents. ICLR 2027.",
+  "Qianyi Chen, Bo Li. (2027). How Synthetic Labels Improve Conformal Prediction: A Perspective on Conditional Coverage. ICLR 2027.",
+  "Chengwei Xu, Ziyang Huang, Bo Li, Jiaye Teng. (2027). Budget-First Conformal Robustness Control under Hard Deployment Budgets. ICLR 2027.",
   "Qianyi Chen, Bo Li. (2026). Just Ramp-up: Debiasing Regression-based Estimator for A/B Tests under Network Interference, NeurIPS 2026.",
   "Kang Wang, Xiao Wang, Bo Li and Renze Xu. (2026). Payoff-Aware Prediction of Population Game Dynamics. NeurIPS 2026.",
   "Yanchen Wu, Bo Li. (2026). Adaptively Grouped Contextual Bandits for Heterogeneous Human-AI Decision Making with Conformal Prediction Sets. ICML 2026.",
@@ -16,7 +19,7 @@ export const publications = [
   "Minqin Zhu, Anpeng Wu, Haoxuan Li, Ruoxuan Xiong, Bo Li, Xiaoqing Yang, Xuan Qin, Peng Zhen, Jiecheng Guo, Fei Wu. (2024). Contrastive balancing representation learning for heterogeneous dose-response curves estimation. AAAI 2024.",
   "Jiashuo Liu, Jiayun Wu, Jie Peng, Xiaoyu Wu, Yang Zheng, Bo Li, Peng Cui. (2024). Enhancing Distributional Stability among Sub-populations. Proceedings of the 27th International Conference on Artificial Intelligence and Statistics (AISTAT) 2024.",
   "Ziyu Zhao, Kun Kuang, Bo Li, Peng Cui, Runze Wu, Jun Xiao, Fei Wu. (2023). Differentiated matching for individual and average treatment effect estimation. Data Mining and Knowledge Discovery, 37(1), 205–227.",
-  "Kun Kuang, Haotian Wang, Yue Liu, Ruoxuan Xiong, Runze Wu, Weiming Lu, Yueting Zhuang, Fei Wu, Peng Cui, Bo Li. (2023). Stable prediction with leveraging seed variable. IEEE Transactions on Knowledge and Data Engineering (TKDE), 35(6), 6392–6404.",
+  "Kun Kuang, Haotian Wang, Yue Liu, Ruoxuan Xiong, Runze Wu, Weiming Lu, Yueting Zhuang, Fei Wu, Peng Cui. (2023). Stable prediction with leveraging seed variable. IEEE Transactions on Knowledge and Data Engineering (TKDE), 35(6), 6392–6404.",
   "Anpeng Wu, Junkun Yuan, Kun Kuang, Bo Li, Runze Wu, Qiang Zhu, Yueting Zhuang, Fei Wu. (2023). Learning decomposed representations for treatment effect estimation. IEEE Transactions on Knowledge and Data Engineering (TKDE), 35(5), 4989–5001.",
   "Jiashuo Liu, Zheyan Shen, Peng Cui, Linjun Zhou, Kun Kuang, Bo Li. (2023). Distributionally robust learning with stable adversarial training. IEEE Transactions on Knowledge and Data Engineering (TKDE), 35(11), 11288–11300.",
   "Qianyi Chen, Bo Li, Lu Deng, Yong Wang. (2023). Optimized covariance design for ab test on social network under interference. NeurIPS 2023.",
@@ -45,7 +48,7 @@ export const publications = [
   "Bo Li, Baosheng Liang, Xingwei Tong, Jianguo Sun. (2019). On estimation of partially linear varying-coefficient transformation models with censored data. Statistica Sinica, 29(4), 1963–1975.",
   "Hao Wang, Bo Li, Seung Hoon Tong, In-Kap Chang, Kaibo Wang. (2018). A discrete spatial model for wafer yield prediction. Quality Engineering, 30(2), 169–182.",
   "Kun Kuang, Peng Cui, Susan Athey, Ruoxuan Xiong, Bo Li. (2018). Stable prediction across unknown environments. KDD 2018.",
-  "Zheyan Shen, Peng Cui, Kun Kuang, Bo Li, Peixuan Chen. (2018). Causally regularized learning with agnostic data selection bias. ACM MM 2018.",
+  "Zheyan Shen, Peng Cui, Bo Li, Meng Jiang, Peixuan Chen. (2018). Causally regularized learning with agnostic data selection bias. ACM MM 2018.",
   "Kun Kuang, Peng Cui, Bo Li, Meng Jiang, Shiqiang Yang. (2017). Estimating treatment effect in the wild via differentiated confounder balancing. KDD 2017.",
   "Kun Kuang, Peng Cui, Bo Li, Meng Jiang, Shiqiang Yang, Fei Wang. (2017). Treatment effect estimation with data-driven variable decomposition. AAAI 2017.",
   "Luo He, Xiaolei Xie, Hongyan Liu, Bo Li. (2017). How out-of-pocket ratio influences readmission: An analysis based on front sheet of inpatient medical record. International Conference on Smart Health, 67–78.",
