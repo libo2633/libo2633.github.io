@@ -47,12 +47,12 @@ const content = {
     aboutBody: 'Since 2006, I have served the School of Economics and Management at Tsinghua University as an assistant professor, associate professor, and tenured associate professor. My research explores applications of data science, causal inference, and machine learning in economics, management, and online platforms.',
     research: [
       {
-        title: 'Decision-making and prediction with complex data',
-        description: 'Developing robust statistical learning, prediction, and decision-making methods for complex data environments.',
+        title: 'Statistics and learning in complex and interactive settings',
+        description: 'Develop statistical inference and learning tools for complex, interactive data to enable principled prediction, decision-making, and mechanism design across economic and management settings.',
       },
       {
-        title: 'Artificial intelligence, the economy, and society',
-        description: 'Investigating artificial intelligence and data-driven methods in economic management, platform ecosystems, and societal contexts.',
+        title: 'AI systems as collective economic infrastructure',
+        description: 'Investigate learning and AI-enabled systems within platform ecosystems and social contexts, where collective intelligence arises from aligned incentives, uncertainty management, and multi-agent interaction.',
       },
     ],
     education: [
@@ -101,12 +101,12 @@ const content = {
     aboutBody: '2006 年至今，我先后担任清华大学经济管理学院助理教授、副教授、长聘副教授。我的研究关注数据科学、因果推断与机器学习方法在经济管理和线上平台中的应用。',
     research: [
       {
-        title: '复杂数据驱动的决策与预测',
-        description: '面向复杂数据环境，研究稳健的统计学习、预测与决策方法。',
+        title: '复杂交互情境下的统计与学习',
+        description: '面向复杂、交互式数据，发展统计推断与学习工具，为经济管理场景中的预测、决策与机制设计提供严谨的方法基础。',
       },
       {
-        title: '人工智能与经济社会',
-        description: '研究人工智能与数据驱动方法在经济管理、平台生态与社会问题中的应用。',
+        title: '人工智能系统作为集体性经济基础设施',
+        description: '研究平台生态与社会情境中的学习与人工智能赋能系统，关注如何通过激励协调、不确定性管理和多智能体交互形成集体智能。',
       },
     ],
     education: [
