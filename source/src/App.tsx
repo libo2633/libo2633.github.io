@@ -61,7 +61,6 @@ const content = {
     ],
     experienceTitle: 'Professional experience',
     experience: "Since 2006, I have served the School of Economics and Management at Tsinghua University as an assistant professor, associate professor, and tenured associate professor. I have led projects supported by the National Natural Science Foundation of China, the Beijing Young Talents Program, and Tsinghua University's independent research program, as well as industry collaborations with Tencent, ByteDance, and other companies. I received the 'My Favorite Teacher' honor at the fourth Tsinghua University Qingyun Zhuguang Awards.",
-    publicationNote: `${publications.length} publications, listed in the order of the original faculty profile.`,
     scholarUrl: 'https://scholar.google.com/citations?hl=zh-CN&user=GaJXFWMAAAAJ',
     filterLabel: 'Publication filters',
     searchLabel: 'Search publications, authors, journals, or conferences',
@@ -115,7 +114,6 @@ const content = {
     ],
     experienceTitle: '工作经历',
     experience: '2006 年至今，先后担任清华大学经济管理学院助理教授、副教授、长聘副教授，主持国家自然科学基金青年项目、面上项目，北京市青年英才计划项目，清华大学自主科研项目，及腾讯、字节跳动等公司合作项目。曾获得第四届清华大学“清韵烛光”我最喜爱的教师称号。',
-    publicationNote: `共 ${publications.length} 条题录，按原主页顺序排列。`,
     scholarUrl: 'https://scholar.google.com/citations?hl=zh-CN&user=GaJXFWMAAAAJ',
     filterLabel: '论文筛选',
     searchLabel: '搜索论文、作者或期刊会议',
@@ -350,7 +348,6 @@ export default function App() {
                 <h2 id="publications-title">
                   {isZh ? <>学术成果 <span lang="en">Publications</span></> : 'Publications'}
                 </h2>
-                <p className="section-note">{copy.publicationNote}</p>
               </div>
               <a className="scholar-link" href={copy.scholarUrl} target="_blank" rel="noreferrer">
                 Google Scholar <ArrowUpRight aria-hidden="true" />
